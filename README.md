@@ -1,2 +1,2 @@
-# Gideon
+# gideon
 É uma IA
